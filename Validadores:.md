@@ -1,0 +1,2 @@
+1. Validar un [atributo de un objeto.](https://github.com/barjuegocreador93/Programacion-Orintada-Objetos/commit/04fd3c2b154a2c4dcca8e57e11f1ce04348783dc) 
+2. Usar una [función externa al objeto ](https://github.com/barjuegocreador93/Programacion-Orintada-Objetos/commit/5dab711cc2ce854803a1d286a22b5e50a64d6a44) y se [implementa.](https://github.com/barjuegocreador93/Programacion-Orintada-Objetos/commit/51686e3c7765787b4227a9420d38e0395e1701c2)
